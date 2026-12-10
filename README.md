@@ -41,8 +41,26 @@ marketing category.
    **Auto 4:3/3:2**.
 4. In the game's patch list, disable the official **Widescreen 16:9** group, then enable
    exactly one **Ultrawide** group matching your resolution.
-5. To adjust FOV, run the tool in the package's `FOV/` folder. Live adjustment requires
-   PINE and is available on Linux and Windows.
+5. To use the live FOV adjuster, enable PINE in PCSX2:
+   - PCSX2 hides advanced options by default. First enable **Show Advanced Settings**
+     (the exact menu name varies slightly between PCSX2 versions).
+   - Open **Settings → Advanced**, enable **PINE**, and set **PINE Slot** to `28011`.
+   - Fully quit and restart PCSX2 after enabling PINE. Applying the setting alone does
+     not start the PINE listener.
+6. Run the FOV adjuster from the package's `FOV/` folder:
+   - **Windows:** double-click `FOV\fov-win.bat`.
+   - **Linux, file manager:** make `FOV/fov-linux.sh` executable with
+     **Properties → Permissions → Allow executing file as program** (some file managers
+     call this **Run as a Program**), then double-click it.
+   - **Linux, terminal:** run it without changing permissions:
+
+     ```bash
+     cd /path/to/FOV
+     bash ./fov-linux.sh
+     ```
+
+     Alternatively, run `chmod +x fov-linux.sh` once and then launch it with
+     `./fov-linux.sh`.
 
 If PCSX2 and *BLACK* are already running when you install or replace the pnach, restart
 the game once. Subsequent live FOV changes do not require a restart.
