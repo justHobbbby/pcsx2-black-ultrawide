@@ -7,20 +7,20 @@ Download the package matching your game version, resolution, and operating syste
 | --- | --- | --- | --- | --- |
 | BLACK (USA) / SLUS-21376 | 5C891FF1 | 21:9 · 2560×1080 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-USA-2560x1080-Windows.zip) |
 | BLACK (USA) / SLUS-21376 | 5C891FF1 | 21:9 · 2560×1080 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-USA-2560x1080-Linux.tar.gz) |
-| BLACK (USA) / SLUS-21376 | 5C891FF1 | 21:9 · 3440×1440 (Default) | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-USA-3440x1440-Windows.zip) |
-| BLACK (USA) / SLUS-21376 | 5C891FF1 | 21:9 · 3440×1440 (Default) | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-USA-3440x1440-Linux.tar.gz) |
+| BLACK (USA) / SLUS-21376 | 5C891FF1 | 21:9 · 3440×1440 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-USA-3440x1440-Windows.zip) |
+| BLACK (USA) / SLUS-21376 | 5C891FF1 | 21:9 · 3440×1440 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-USA-3440x1440-Linux.tar.gz) |
 | BLACK (USA) / SLUS-21376 | 5C891FF1 | 21:9 · 3840×1600 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-USA-3840x1600-Windows.zip) |
 | BLACK (USA) / SLUS-21376 | 5C891FF1 | 21:9 · 3840×1600 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-USA-3840x1600-Linux.tar.gz) |
 | BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 2560×1080 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-2560x1080-Windows.zip) |
 | BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 2560×1080 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-2560x1080-Linux.tar.gz) |
-| BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 3440×1440 (Default) | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-3440x1440-Windows.zip) |
-| BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 3440×1440 (Default) | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-3440x1440-Linux.tar.gz) |
+| BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 3440×1440 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-3440x1440-Windows.zip) |
+| BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 3440×1440 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-3440x1440-Linux.tar.gz) |
 | BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 3840×1600 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-3840x1600-Windows.zip) |
 | BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 3840×1600 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-3840x1600-Linux.tar.gz) |
 | BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 2560×1080 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-2560x1080-Windows.zip) |
 | BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 2560×1080 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-2560x1080-Linux.tar.gz) |
-| BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 3440×1440 (Default) | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-3440x1440-Windows.zip) |
-| BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 3440×1440 (Default) | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-3440x1440-Linux.tar.gz) |
+| BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 3440×1440 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-3440x1440-Windows.zip) |
+| BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 3440×1440 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-3440x1440-Linux.tar.gz) |
 | BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 3840×1600 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-3840x1600-Windows.zip) |
 | BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 3840×1600 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-3840x1600-Linux.tar.gz) |
 
