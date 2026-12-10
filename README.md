@@ -72,10 +72,4 @@ marketing category.
 If PCSX2 and *BLACK* are already running when you install or replace the pnach, restart
 the game once. Subsequent live FOV changes do not require a restart.
 
-## Details
-
-- [BLACK Japan](Black/JPN/README.md)
-- [BLACK USA](Black/USA/README.md)
-- [BLACK Europe](Black/EUR/README.md)
-
 Game content and trademarks belong to their respective owners.
