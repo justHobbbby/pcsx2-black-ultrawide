@@ -1,5 +1,7 @@
 # BLACK — Ultrawide + Live FOV for PCSX2
 
+**Demo** — Click the image to watch the actual gameplay on YouTube.
+
 [![Watch the BLACK ultrawide demo](https://img.youtube.com/vi/gcZ-_A39svE/maxresdefault.jpg)](https://www.youtube.com/watch?v=gcZ-_A39svE)
 
 Ultrawide patches and a live FOV adjuster for *BLACK* on PCSX2 2.8.x.
