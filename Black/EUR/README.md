@@ -1,5 +1,3 @@
-English | [中文](README.zh-CN.md)
-
 # BLACK — 21:9 Ultrawide + Live FOV (PCSX2)
 
 21:9 true-aspect (Hor+) patch for *BLACK* (Europe), derived from the official PCSX2

@@ -74,8 +74,8 @@ the game once. Subsequent live FOV changes do not require a restart.
 
 ## Details
 
-- [BLACK Japan](Black/JPN/README.md) · [中文](Black/JPN/README.zh-CN.md)
-- [BLACK USA](Black/USA/README.md) · [中文](Black/USA/README.zh-CN.md)
-- [BLACK Europe](Black/EUR/README.md) · [中文](Black/EUR/README.zh-CN.md)
+- [BLACK Japan](Black/JPN/README.md)
+- [BLACK USA](Black/USA/README.md)
+- [BLACK Europe](Black/EUR/README.md)
 
 Game content and trademarks belong to their respective owners.
