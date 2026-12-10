@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "game": "BLACK (Japan)",
+  "serial": "SLPM-66354",
+  "crc": "B3A9F9ED",
+  "pnach_name": "SLPM-66354_B3A9F9ED.pnach",
+  "fov": {
+    "init_addr": "0x0010FE2C",
+    "ads_addr": "0x00158168",
+    "literal_addr": "0x00397108",
+    "original_word": "3C01428C",
+    "default_base": 70.0,
+    "ui_min_v": 30.0,
+    "ui_max_v": 100.0,
+    "ui_warn_v": [45.0, 75.0],
+    "grid": "lui"
+  },
+  "camera": {
+    "manager_base": "0x004BD980",
+    "bases": ["0x004CACE0", "0x004CAD80", "0x004CAE20"],
+    "fov_ptr_slots": ["0x004CAD48", "0x004CADE8", "0x004CAE88"],
+    "owner_camera_offset": "0x68",
+    "owner_backptr_offset": "0x30"
+  },
+  "player": {
+    "global": "0x0040F63C",
+    "hip_offset": "0x700",
+    "alt_offset": "0x750",
+    "aim_offset": "0x7E1"
+  },
+  "aspect": {
+    "flags": ["0x203BF03C", "0x204BC950", "0x204BD98C"],
+    "camera0_aspect": "0x204CAD54",
+    "camera1_fov_factor": "0x204CADF0",
+    "camera1_aspect": "0x204CADF4",
+    "camera2_aspect": "0x204CAE94",
+    "hud_shrink": "0x205BC390",
+    "sixteen_nine": {"a": "3FE38E39", "p": "3FAAAAAB", "k": "3F400000"},
+    "community_p": "3FE00000",
+    "community_k": "3F400000"
+  },
+  "resolutions": [
+    {"w": 2560, "h": 1080, "a": "4017B426", "p": "3FE38E39", "k1": "3F100000", "k2": "3F2646E1"},
+    {"w": 3440, "h": 1440, "a": "4018E38E", "p": "3FE55555", "k1": "3F0EE23C", "k2": "3F25A192"},
+    {"w": 3840, "h": 1600, "a": "4019999A", "p": "3FE66666", "k1": "3F0E38E4", "k2": "3F253F4E"},
+    {"w": 2520, "h": 1080, "a": "40155555", "p": "3FE00000", "k1": "3F124925", "k2": "3F279762"}
+  ],
+  "validation": {
+    "fov_degrees_range": [5.0, 170.0],
+    "pointer_range": ["0x00100000", "0x02000000"]
+  }
+}

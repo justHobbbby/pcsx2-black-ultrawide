@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "elf_name": "SLPM_663.54.elf",
+  "elf_sha256": "bf70d92152237eae6908e973d44dde8ce49d9e7e32b34e9b7ad41f79ad569f43",
+  "elf_size": 3372252,
+  "elf_in_repo": false,
+  "file_offset_rule": "vaddr - 0xFF000",
+  "byte_order": "little-endian",
+  "date": "2026-12-06",
+  "extraction_command": "python3 -c \"import struct; d=open('SLPM_663.54.elf','rb').read(); [print('%08X=%08X' % (a, struct.unpack_from('<I', d, a-0xFF000)[0])) for a in (0x10FE2C,0x10FE30,0x10FE60,0x10FE70,0x158168,0x15816C)]\"",
+  "words": {
+    "0010FE2C": "3C01428C",
+    "0010FE30": "44810000",
+    "0010FE60": "E6E00750",
+    "0010FE70": "E6E00700",
+    "00158168": "3C01428C",
+    "0015816C": "44816000"
+  }
+}

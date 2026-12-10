@@ -1,0 +1,45 @@
+gametitle=BLACK (Japan) SLPM-66354 B3A9F9ED 3440x1440
+comment=21:9 true-aspect (Hor+) patch, derived from the official PCSX2 16:9 patch. Enable exactly ONE ultrawide group and disable the official "Widescreen 16:9" group. FOV uses a boot-installed live bridge; every bridge line is patch=0.
+comment=Constants: A=W/H=4018E38E, p=3A/4=3FE55555, k=(4/3)/A=3F0EE23C. At 16:9 these reduce exactly to the official 3FE38E39 / 3FAAAAAB / 3F400000.
+
+[Ultrawide 21:9 3440x1440]
+author=derived from the official PCSX2 16:9 patch (No.47 / Arapapa); 21:9 derivation and FOV knob by this project
+description=Enable EXACTLY ONE ultrawide group. Disable the official "Widescreen 16:9" group. Leave the optional groups off until the aspect pass is clean. HUD shrink = linear k (variant A).
+gsaspectratio=3440:1440
+comment=Vertical FOV 55.41 (base 70.0) ; horizontal ~102.88 ; A=2.388889
+// --- widescreen enable flags (data words, not code) ---
+patch=1,EE,203BF03C,word,00000001 // 0 -> 1 : global .data widescreen flag
+patch=1,EE,204BC950,word,00000001 // 0 -> 1 : secondary manager widescreen flag (heap)
+patch=1,EE,204BD98C,word,00000001 // 0 -> 1 : render/camera manager +0xC flag
+// --- projection / camera constants (data floats) ---
+patch=1,EE,204CAD54,word,4018E38E // camera0 +0x74 aspect A            (16:9 was 3FE38E39)
+patch=1,EE,204CADF0,word,3FE55555 // camera1 +0x70 Hor+ factor p=3A/4   (16:9 was 3FAAAAAB)
+patch=1,EE,204CADF4,word,4018E38E // camera1 +0x74 aspect A            (16:9 was 3FE38E39)
+patch=1,EE,204CAE94,word,4018E38E // camera2 +0x74 aspect A            (16:9 was 3FE38E39)
+patch=1,EE,205BC390,word,3F0EE23C // HUD x shrink k=(4/3)/A             (16:9 was 3F400000)
+// --- vertical FOV: static bridge + one live-loaded float ---
+// The original lui/mtc1 pairs now load a writable float from 0x00397108.
+// patch=0 installs the bridge once; the tool updates only the literal slot at runtime.
+patch=0,EE,0010FE2C,word,3C010039 // spawn/level init: lui at,literal-high
+patch=0,EE,0010FE30,word,C4207108 // spawn/level init: lwc1 f0,literal-low(at)
+patch=0,EE,00158168,word,3C010039 // ADS/zoom setter: lui at,literal-high
+patch=0,EE,0015816C,word,C42C7108 // ADS/zoom setter: lwc1 f12,literal-low(at)
+patch=0,EE,00397108,word,428C0000 // shared live FOV base 70.0  (tool edits only this)
+
+[60 FPS]
+author=Gabominated
+description=Optional, leave off for the first pass. Native 60 FPS; may need EE overclock (~180%). Test separately.
+patch=1,EE,001C5C38,word,24040001 //24040002
+patch=1,EE,001251B4,word,24040001 //24040002
+patch=1,EE,00102648,word,2404003C //2404001E
+patch=1,EE,001251A0,word,2410003C //2410001E
+
+[Video Mode]
+author=Gabominated
+description=Optional. Always show the standard 480p video selector.
+patch=1,EE,003BE924,word,00000001
+
+[No Blur While Reload]
+author=Gabominated
+description=Optional. Remove the reload blur.
+patch=1,EE,005721D4,word,00000000

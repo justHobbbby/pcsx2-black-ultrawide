@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "elf_name": "SLUS_213.76.elf",
+  "elf_sha256": "141b05209570458af9c8e27ab1911f258da6353909d813cd572df026254ffe4c",
+  "elf_size": 3371868,
+  "elf_in_repo": false,
+  "file_offset_rule": "vaddr - 0xFF000",
+  "byte_order": "little-endian",
+  "date": "2026-12-08",
+  "extraction_command": "python3 -c \"import struct; d=open('SLUS_213.76.elf','rb').read(); [print('%08X=%08X' % (a, struct.unpack_from('<I', d, a-0xFF000)[0])) for a in (0x10FD4C,0x10FD50,0x10FD80,0x10FD90,0x158040,0x158044)]\"",
+  "words": {
+    "0010FD4C": "3C01428C",
+    "0010FD50": "44810000",
+    "0010FD80": "E6E00750",
+    "0010FD90": "E6E00700",
+    "00158040": "3C01428C",
+    "00158044": "44816000"
+  }
+}
