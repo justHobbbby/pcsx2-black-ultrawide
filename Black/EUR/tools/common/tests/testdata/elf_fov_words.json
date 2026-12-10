@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "elf_name": "SLES_538.86",
+  "elf_sha256": "bbed3444a22d28b7fdc641e15a1759b6ece1c9cbc5a13331586025ff8fc2b948",
+  "elf_size": 3371996,
+  "elf_in_repo": false,
+  "file_offset_rule": "vaddr - 0xFF000",
+  "byte_order": "little-endian",
+  "date": "2026-12-10",
+  "extraction_command": "python3 -c \"import struct; d=open('SLES_538.86','rb').read(); [print('%08X=%08X' % (a, struct.unpack_from('<I', d, a-0xFF000)[0])) for a in (0x10FDFC,0x10FE00,0x10FE30,0x10FE40,0x1580F0,0x1580F4)]\"",
+  "words": {
+    "0010FDFC": "3C01428C",
+    "0010FE00": "44810000",
+    "0010FE30": "E6E00750",
+    "0010FE40": "E6E00700",
+    "001580F0": "3C01428C",
+    "001580F4": "44816000"
+  }
+}

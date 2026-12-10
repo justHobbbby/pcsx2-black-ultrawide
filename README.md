@@ -17,6 +17,12 @@ Download the package matching your game version, resolution, and operating syste
 | BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 3440×1440 (Default) | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-3440x1440-Linux.tar.gz) |
 | BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 3840×1600 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-3840x1600-Windows.zip) |
 | BLACK (Japan) / SLPM-66354 | B3A9F9ED | 21:9 · 3840×1600 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-JPN-3840x1600-Linux.tar.gz) |
+| BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 2560×1080 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-2560x1080-Windows.zip) |
+| BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 2560×1080 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-2560x1080-Linux.tar.gz) |
+| BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 3440×1440 (Default) | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-3440x1440-Windows.zip) |
+| BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 3440×1440 (Default) | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-3440x1440-Linux.tar.gz) |
+| BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 3840×1600 | Windows | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-3840x1600-Windows.zip) |
+| BLACK (Europe) / SLES-53886 | ADDFF505 | 21:9 · 3840×1600 | Linux | [Download](https://github.com/justHobbbby/pcsx2-black-ultrawide/releases/latest/download/BLACK-EUR-3840x1600-Linux.tar.gz) |
 
 All three resolutions are presented using the monitor industry’s standard **21:9**
 marketing category.
@@ -30,6 +36,7 @@ marketing category.
    | --- | --- |
    | Japan | `SLPM-66354_B3A9F9ED.pnach` |
    | USA | `SLUS-21376_5C891FF1.pnach` |
+   | Europe | `SLES-53886_ADDFF505.pnach` |
 
    Common locations:
 
@@ -69,5 +76,6 @@ the game once. Subsequent live FOV changes do not require a restart.
 
 - [BLACK Japan](Black/JPN/README.md) · [中文](Black/JPN/README.zh-CN.md)
 - [BLACK USA](Black/USA/README.md) · [中文](Black/USA/README.zh-CN.md)
+- [BLACK Europe](Black/EUR/README.md) · [中文](Black/EUR/README.zh-CN.md)
 
 Game content and trademarks belong to their respective owners.
