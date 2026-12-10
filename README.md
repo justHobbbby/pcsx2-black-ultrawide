@@ -1,0 +1,1 @@
+# pcsx2-black-ultrawide
