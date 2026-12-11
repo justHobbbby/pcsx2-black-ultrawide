@@ -33,22 +33,19 @@ marketing category.
 
 ## Install
 
-1. Download the archive for your game, resolution, and OS, then extract it
-   completely before doing anything else:
+1. Download the archive for your game, resolution, and OS and extract it completely —
+   every folder and file, not just the parts you think you need. Which tool you use to
+   extract is up to you; what matters is that nothing stays inside the archive:
 
-   - **Windows:** right-click the `.zip` and choose **Extract All** (on Windows 11 this
-     sits under **Show more options**).
-   - **Linux:** open the `.tar.gz` in your archive manager, or extract it from a
-     terminal:
+   - `pnach/` — the resolution-specific patch file.
+   - `FOV/` — the live FOV adjuster. `fov-win.bat` (Windows) or `fov-linux.sh` (Linux)
+     is only a launcher: it cannot start on its own, it needs the `FOV/common/` folder
+     and the `FOV/windows/` or `FOV/linux/` folder that ship beside it.
+   - `README.txt` and `LICENSE`.
 
-     ```bash
-     tar xzf BLACK-<GAME>-<RESOLUTION>-Linux.tar.gz
-     ```
-
-   Everything you need comes out of that one extraction: the `pnach/` folder, the
-   `FOV/` folder, and `README.txt`. Do not copy single files out of the archive
-   preview window and do not launch anything from inside it — the FOV launcher loads
-   files from folders that sit next to it.
+   So do not copy a single file out of the archive preview window, and do not run
+   anything from inside the archive: extract the package to a real folder first and work
+   from there.
 2. Copy the pnach from `pnach/` into PCSX2's `patches` folder. Keep its exact filename:
 
    | Game | Pnach filename |
@@ -73,9 +70,8 @@ marketing category.
    - Open **Settings → Advanced**, enable **PINE**, and set **PINE Slot** to `28011`.
    - Fully quit and restart PCSX2 after enabling PINE. Applying the setting alone does
      not start the PINE listener.
-6. Run the FOV adjuster from the extracted package's `FOV/` folder. Keep `FOV/`
-   exactly as extracted — the launcher loads `FOV/common/` plus `FOV/linux/` or
-   `FOV/windows/`, so moving the launcher out on its own breaks it.
+6. Run the FOV adjuster from the extracted package's `FOV/` folder — the whole folder
+   from step 1, never a copy of just the launcher:
    - **Windows:** double-click `FOV\fov-win.bat`. Nothing to install: it uses the
      PowerShell 5.1 and .NET Framework 4.x that ship with Windows.
    - **Linux, file manager:** make `FOV/fov-linux.sh` executable with
