@@ -33,7 +33,22 @@ marketing category.
 
 ## Install
 
-1. Download and extract the package for your game, resolution, and OS.
+1. Download the archive for your game, resolution, and OS, then extract it
+   completely before doing anything else:
+
+   - **Windows:** right-click the `.zip` and choose **Extract All** (on Windows 11 this
+     sits under **Show more options**).
+   - **Linux:** open the `.tar.gz` in your archive manager, or extract it from a
+     terminal:
+
+     ```bash
+     tar xzf BLACK-<GAME>-<RESOLUTION>-Linux.tar.gz
+     ```
+
+   Everything you need comes out of that one extraction: the `pnach/` folder, the
+   `FOV/` folder, and `README.txt`. Do not copy single files out of the archive
+   preview window and do not launch anything from inside it — the FOV launcher loads
+   files from folders that sit next to it.
 2. Copy the pnach from `pnach/` into PCSX2's `patches` folder. Keep its exact filename:
 
    | Game | Pnach filename |
@@ -58,8 +73,11 @@ marketing category.
    - Open **Settings → Advanced**, enable **PINE**, and set **PINE Slot** to `28011`.
    - Fully quit and restart PCSX2 after enabling PINE. Applying the setting alone does
      not start the PINE listener.
-6. Run the FOV adjuster from the package's `FOV/` folder:
-   - **Windows:** double-click `FOV\fov-win.bat`.
+6. Run the FOV adjuster from the extracted package's `FOV/` folder. Keep `FOV/`
+   exactly as extracted — the launcher loads `FOV/common/` plus `FOV/linux/` or
+   `FOV/windows/`, so moving the launcher out on its own breaks it.
+   - **Windows:** double-click `FOV\fov-win.bat`. Nothing to install: it uses the
+     PowerShell 5.1 and .NET Framework 4.x that ship with Windows.
    - **Linux, file manager:** make `FOV/fov-linux.sh` executable with
      **Properties → Permissions → Allow executing file as program** (some file managers
      call this **Run as a Program**), then double-click it.
@@ -72,6 +90,20 @@ marketing category.
 
      Alternatively, run `chmod +x fov-linux.sh` once and then launch it with
      `./fov-linux.sh`.
+   - **Linux requirement:** the adjuster is a Python 3 + Tkinter dialog. Check it with
+     `python3 -c "import tkinter"`; if that prints an error, install the Tk binding
+     first:
+
+     | Distro | Command |
+     | --- | --- |
+     | Fedora | `sudo dnf install python3-tkinter` |
+     | Debian / Ubuntu / Mint | `sudo apt install python3-tk` |
+     | Arch / Manjaro | `sudo pacman -S tk` |
+
+     If the dialog never appears, launch it once from a terminal
+     (`bash ./fov-linux.sh`): a double-clicked launcher has no terminal, so a missing
+     module, a missing display or a missing pnach looks like nothing happening at all,
+     while the terminal prints the actual reason.
 
 If PCSX2 and *BLACK* are already running when you install or replace the pnach, restart
 the game once. Subsequent live FOV changes do not require a restart.
